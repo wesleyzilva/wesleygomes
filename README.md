@@ -1,11 +1,13 @@
 <h1 align="center">Wesley Gomes da Silva</h1>
 
 <p align="center">
-  <em>Agentic TPM & Applied AI Engineer · Engineer & Founder of DataSocIAl · Nearshore UTC-3 · English-first</em>
+  <strong>TPM & Applied AI Engineer | Payments Data</strong><br/>
+  <em>AI & Data Products (Databricks, Cloud) · Engineer & Founder of DataSocIAl · Nearshore UTC-3 · English-first</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Applied_AI-Agents_%7C_MCP_%7C_RAG-6D28D9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Payments_Data-B2B_%7C_Utility_Billing-0E9F6E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Applied_AI-LLM_%7C_Agents_%7C_MCP-6D28D9?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Claude-Agentic_Workflows-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
   <img src="https://img.shields.io/badge/Databricks-Lakehouse-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
   <img src="https://img.shields.io/badge/Amplitude_%7C_Datadog-Journey_Data-632CA6?style=for-the-badge&logo=datadog&logoColor=white"/>
@@ -27,12 +29,12 @@
 
 **[wesleyzilva.github.io/portfolio](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=global_portfolio)** is the primary entry point for recruiters, hiring managers and partners. It contains:
 
-- Project case studies with context, role, actions and results on every card
+- Project case studies with context, role, actions and results on every card, starting with payments data
 - The `#askToTPM_agentic` chat, which answers interviewer questions with sources from the CV
-- ATS-friendly CVs (Agentic TPM and IT Coordinator) plus the CV in six languages
+- ATS-friendly CVs (TPM & Applied AI Engineer and IT Coordinator) plus the CV in six languages
 - An `llms.txt` profile so AI assistants and search tools read the same facts
 
-This GitHub profile is the **overview and evidence base** behind those claims: production code, live demos and project-level proof of the delivery record.
+This GitHub profile is the **overview and evidence base** behind those claims: production code, live demos and project-level proof of the delivery record. Roles, dates and numbers match the [LinkedIn profile](https://www.linkedin.com/in/wesleyzilva/).
 
 ---
 
@@ -42,12 +44,13 @@ Every term below maps to evidence in the portfolio and to a question the chat an
 
 | Search term | Evidence | Where to verify |
 |-------------|----------|-----------------|
-| **Agentic TPM** | AI agents and MCP connections in product discovery and delivery; GenAI rollout across 5 international squads | [About](https://wesleyzilva.github.io/portfolio/#about) · chat: *"What does he know about agentic delivery?"* |
-| **Applied AI Engineer** | Agentic workflows with MCP connections to Databricks, Amplitude and Datadog over user-journey and payments data | [Project 13](https://wesleyzilva.github.io/portfolio/#portfolio) · chat: *"What is his Applied AI Engineer experience with journey and payments data?"* |
+| **Applied AI Engineer \| Payments Data** | Current role: data-driven B2B payment journeys with Databricks, Amplitude and Datadog, and an LLM-based recommendation system; 20% fewer checkout drop-offs and 35% shorter PRD cycles | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) · chat: *"What has he done with payments data?"* |
+| **TPM** | Tech Project Manager and Agile Delivery Lead: SAFe PI Planning for 5 international squads (35+ members); GitHub Copilot and GenAI rollout, up to 45% faster SDLC | [Career](https://wesleyzilva.github.io/portfolio/#about) · chat: *"Is he a TPM?"* |
 | **Engineer & Founder (DataSocIAl)** | ONGanizator, a governance, fundraising and impact-monitoring platform for social-impact organizations | [Project 14](https://wesleyzilva.github.io/portfolio/#portfolio) · [live demo](https://wesleyzilva.github.io/ONGanizator/) · chat: *"What is DataSocIAl?"* |
-| **Tech Product Owner** | Technical discovery for B2B payment flows (Pix, Bacen-compliant rails) | [Last 2 years](https://wesleyzilva.github.io/portfolio/#last-two-years) · chat: *"What is his current role?"* |
-| **ML / Computer Vision** | Postgraduate study labs in TensorFlow.js: a talent recommender system and a game that generates YOLO datasets | [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) (postgraduate studies) |
-| **AI Engineering education** | Postgraduate in AI Engineering, expected completion 2027; coursework in [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) | [ATS CV](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) · chat: *"What is his education?"* |
+| **Agentic AI delivery** | AI agents and MCP connections to Databricks, Amplitude and Datadog; GenAI toolkit (Claude, ChatGPT, Cursor, GitHub Copilot) | [About](https://wesleyzilva.github.io/portfolio/#about) · chat: *"What does he know about agentic delivery?"* |
+| **Tech Product Owner** | Technical product discovery and backlog execution for B2B payment flows (Pix, Bacen-compliant rails); Product Owner at XBot (EdTech) | [Last 2 years](https://wesleyzilva.github.io/portfolio/#last-two-years) · chat: *"What is his current role?"* |
+| **ML / Computer Vision** | TensorFlow.js postgraduate study labs: a talent recommender system and a game that generates YOLO datasets | [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) (postgraduate studies) |
+| **AI Engineering education** | Postgraduate in AI Engineering at Centro Universitário Plínio Leite (Oct 2026 – 2027); coursework in [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) | [ATS CV](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) · chat: *"What is his education?"* |
 
 ---
 
@@ -72,13 +75,44 @@ Brazil at UTC-3 gives US clients full working-day overlap and EU clients a produ
 
 | Metric | Evidence | Proof |
 |--------|----------|-------|
-| 14+ years | Leading technology and operational delivery across financial services and enterprise | [Career](https://wesleyzilva.github.io/portfolio/#about) |
+| 20% fewer checkout drop-offs | Data-driven B2B payment journeys and an LLM-based recommendation system across enterprise utility billing flows | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) · LinkedIn Project 21 |
+| R$500M+ monthly · 100% accuracy | Payment flows after a Databricks/Spark lakehouse migration with MLOps under BACEN and FEBRABAN rules | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
 | 80M+ daily transactions | Data-intensive pipeline management with financial and regulatory impact | [Project 02](https://wesleyzilva.github.io/portfolio/#portfolio) |
-| 1,200 → 300 vulnerabilities | DevSecOps remediation across 110 Java/Angular applications in 9 months | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) |
-| R$500M+ monthly | Reconciliation under structured monitoring across distributed infrastructure | [Project 02](https://wesleyzilva.github.io/portfolio/#portfolio) |
-| 40% faster ETL | Pentaho → Databricks and Tableau → Power BI migration | [Project 03](https://wesleyzilva.github.io/portfolio/#portfolio) |
-| 3 continents | Distributed and nearshore team leadership in production | [Project 10](https://wesleyzilva.github.io/portfolio/#portfolio) |
-| AI-first model | Agentic workflows and a CV-grounded AI chat, built and in use | [Portfolio chat](https://wesleyzilva.github.io/portfolio/) |
+| 35% shorter PRD cycles | GenAI workflows (Claude, ChatGPT, Cursor, GitHub Copilot) in discovery and refinement | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) |
+| 90% less security risk | 1,200+ vulnerabilities eliminated across 100+ applications in 6 months (Veracode, Rapid7, Wiz), with PCI-DSS and LGPD compliance | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
+| Up to 45% faster SDLC | GitHub Copilot and GenAI workspaces scaled across engineering teams | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
+| 14+ years · 20+ initiatives | Mission-critical delivery across LATAM, the US, the UK, South Africa and India; 5 international squads (35+ members) | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
+| AI-first model | LLM recommendations, agentic workflows and a CV-grounded AI chat, built and in use | [Portfolio chat](https://wesleyzilva.github.io/portfolio/) |
+
+---
+
+## Career Timeline
+
+Roles and dates as on the [LinkedIn profile](https://www.linkedin.com/in/wesleyzilva/) and the [portfolio timeline](https://wesleyzilva.github.io/portfolio/#about).
+
+| Period | Role | Company |
+|--------|------|---------|
+| Aug 2026 – present | **Applied AI Engineer \| Payments Data** | Serasa Experian (Flexpag) · Pato Branco, Brazil |
+| 2025 – present | Engineer & Founder | DataSocIAl · Brazil |
+| Nov 2024 – Aug 2026 | IT Coordinator \| Tech Project Manager | Serasa Experian (Flexpag) · Recife, Brazil |
+| Apr 2021 – Nov 2024 | Agile Delivery Manager | Serasa Experian (Shared Services) · São Carlos, Brazil |
+| Mar 2016 – Apr 2021 | Full Stack Engineer | Serasa Experian · São Carlos, Brazil |
+| Jul 2013 – Mar 2016 | Technical Support Specialist | Amdocs · São Carlos, Brazil |
+| Nov 2010 – Jul 2013 | Product Owner \| EdTech Startup | XBot · São Carlos, Brazil |
+| Jan 2010 – Dec 2010 | International Consultant (French Contractor) | Bernardin Consultants · Cotia, Brazil |
+
+---
+
+## Education & Certifications
+
+| Institution | Program | Period |
+|-------------|---------|--------|
+| **Centro Universitário Plínio Leite** | Postgraduate in AI Engineering | Oct 2026 – 2027 (expected) |
+| **Federal University of São Carlos (UFSCar)** | Postgraduate in Software Engineering, Web, Java and Databases | 2018 – 2019 |
+| **Centro Universitário Central Paulista (UNICEP)** | Bachelor's Degree in Electrical Engineering | 2005 – 2011 |
+
+- **Certifications:** Professional Scrum Master III (PSM III) · Lean Six Sigma Yellow Belt · Certified Angular Developer · Certified JavaScript Developer · Datadog Tagging Best Practices · Datadog Dashboards
+- **Languages:** English (Full Professional) · Spanish (Elementary) · Chinese (Elementary)
 
 ---
 
@@ -143,7 +177,7 @@ quadrantChart
 
 ## Portfolio Projects — The Evidence Base
 
-Each project below is a live deployment, a working MVP or a postgraduate study lab. Together they are the verifiable foundation for the claims made on the [portfolio site](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=projects_table). The breadth is deliberate: applied AI, social-impact platforms, attribution engineering, data pipelines, compliance tooling, e-commerce and loyalty platforms — each one a different dimension of the Agentic TPM + Applied AI Engineer profile.
+Each project below is a live deployment, a working MVP or a postgraduate study lab. Together they are the verifiable foundation for the claims made on the [portfolio site](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=projects_table). The breadth is deliberate: applied AI, social-impact platforms, attribution engineering, data pipelines, compliance tooling, e-commerce and loyalty platforms — each one a different dimension of the TPM & Applied AI Engineer profile.
 
 | Project | Problem Solved | Result | Stack |
 |---------|---------------|--------|-------|
@@ -165,7 +199,7 @@ Each project below is a live deployment, a working MVP or a postgraduate study l
 I integrate AI agents as a first-class part of product and engineering work — not as a shortcut, but as a documented, reproducible workflow:
 
 ```
-Business question / requirement
+Business question (e.g. where do users drop off in the payment journey?)
     └─► Agent with MCP connections (Databricks · Amplitude · Datadog)
              └─► Evidence from real journey and payments data
                       └─► Claude · Cursor · Copilot: options, code and trade-offs
@@ -179,7 +213,7 @@ The same standard runs across these repositories: every `README.md`, every `git-
 
 ## Engineering Principles
 
-- **Evidence before claims** — every number on the portfolio traces to a project card
+- **Evidence before claims** — every number traces to LinkedIn or a project card
 - **AI suggests, humans decide** — AI output is never the single source of truth
 - **Attribution before optimisation** — measure before spending
 - **Flat-file first** — avoid infrastructure until the problem requires it
@@ -192,7 +226,8 @@ The same standard runs across these repositories: every `README.md`, every `git-
 ## Connect
 
 - **Portfolio:** [wesleyzilva.github.io/portfolio](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=connect_section) ← start here
-- **ATS CV:** [Agentic TPM (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf)
+- **ATS CV:** [TPM & Applied AI Engineer (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf)
+- **Video intro:** [Loom](https://www.loom.com/share/3d9412b9affd42d4b438aa9bb0d58c21)
 - **GitHub:** [github.com/wesleyzilva](https://github.com/wesleyzilva) ← project evidence base
 - **LinkedIn:** [linkedin.com/in/wesleyzilva](https://www.linkedin.com/in/wesleyzilva)
 - **Email:** wesley.zilva@gmail.com
