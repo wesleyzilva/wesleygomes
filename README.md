@@ -1,8 +1,8 @@
 <h1 align="center">Wesley Gomes da Silva</h1>
 
 <p align="center">
-  <strong>TPM & Applied AI Engineer | Payments Data</strong><br/>
-  <em>AI & Data Products (Databricks, Cloud) · Engineer & Founder of DataSocIAl · Nearshore UTC-3 · English-first</em>
+  <strong>Applied AI Engineer & Agentic TPM</strong><br/>
+  <em>Payments Data · AI & Data Products (Databricks, Cloud) · Engineer & Founder of DataSocIAl · Nearshore UTC-3 · English-first</em>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <strong>→ Full portfolio, case studies and CV chat: <a href="https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=header">wesleyzilva.github.io/portfolio</a></strong>
+  <strong>→ Ask my agent or check a job description: <a href="https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=header">wesleyzilva.github.io/portfolio</a></strong>
 </p>
 
 ---
@@ -29,9 +29,10 @@
 
 **[wesleyzilva.github.io/portfolio](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=global_portfolio)** is the primary entry point for recruiters, hiring managers and partners. It contains:
 
+- An agent on the home page that answers interviewer questions with sources from the CV and highlights the evidence
+- A job description match: paste a job post and each requirement is marked evidence, adjacent or to discuss, with the right CV
 - Project case studies with context, role, actions and results on every card, starting with payments data
-- The `#askToTPM_agentic` chat, which answers interviewer questions with sources from the CV
-- ATS-friendly CVs (TPM & Applied AI Engineer and IT Coordinator) plus the CV in six languages
+- ATS-friendly CVs (Applied AI Engineer & Agentic TPM and IT Coordinator) plus the classic CV in seven languages
 - An `llms.txt` profile so AI assistants and search tools read the same facts
 
 This GitHub profile is the **overview and evidence base** behind those claims: production code, live demos and project-level proof of the delivery record. Roles, dates and numbers match the [LinkedIn profile](https://www.linkedin.com/in/wesleyzilva/).
@@ -45,12 +46,14 @@ Every term below maps to evidence in the portfolio and to a question the chat an
 | Search term | Evidence | Where to verify |
 |-------------|----------|-----------------|
 | **Applied AI Engineer \| Payments Data** | Current role: data-driven B2B payment journeys with Databricks, Amplitude and Datadog, and an LLM-based recommendation system; 20% fewer checkout drop-offs and 35% shorter PRD cycles | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) · chat: *"What has he done with payments data?"* |
-| **TPM** | Tech Project Manager and Agile Delivery Lead: SAFe PI Planning for 5 international squads (35+ members); GitHub Copilot and GenAI rollout, up to 45% faster SDLC | [Career](https://wesleyzilva.github.io/portfolio/#about) · chat: *"Is he a TPM?"* |
+| **Agentic TPM** | Tech Project Manager and Agile Delivery Lead with AI agents in the loop: SAFe PI Planning for 5 international squads (35+ members); GitHub Copilot and GenAI rollout, up to 45% faster SDLC; agentic workflows with MCP, 35% shorter PRD cycles | [Career](https://wesleyzilva.github.io/portfolio/#about) · chat: *"What does he know about agentic delivery?"* |
 | **Engineer & Founder (DataSocIAl)** | ONGanizator, a governance, fundraising and impact-monitoring platform for social-impact organizations | [Project 14](https://wesleyzilva.github.io/portfolio/#portfolio) · [live demo](https://wesleyzilva.github.io/ONGanizator/) · chat: *"What is DataSocIAl?"* |
-| **Agentic AI delivery** | AI agents and MCP connections to Databricks, Amplitude and Datadog; GenAI toolkit (Claude, ChatGPT, Cursor, GitHub Copilot) | [About](https://wesleyzilva.github.io/portfolio/#about) · chat: *"What does he know about agentic delivery?"* |
+| **Agentic AI delivery** | AI agents and MCP connections to Databricks, Amplitude and Datadog; GenAI toolkit (Claude, ChatGPT, Cursor, GitHub Copilot) | [Two roles](https://wesleyzilva.github.io/portfolio/#roles) · chat: *"Is he a TPM?"* |
 | **Tech Product Owner** | Technical product discovery and backlog execution for B2B payment flows (Pix, Bacen-compliant rails); Product Owner at XBot (EdTech) | [Last 2 years](https://wesleyzilva.github.io/portfolio/#last-two-years) · chat: *"What is his current role?"* |
 | **ML / Computer Vision** | TensorFlow.js postgraduate study labs: a talent recommender system and a game that generates YOLO datasets | [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) (postgraduate studies) |
 | **AI Engineering education** | Postgraduate in AI Engineering at Centro Universitário Plínio Leite (Oct 2026 – 2027); coursework in [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) | [ATS CV](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) · chat: *"What is his education?"* |
+
+> **Hiring for a specific role?** Paste the job description into the agent on the [portfolio](https://wesleyzilva.github.io/portfolio/#agent): each requirement comes back as *Evidence in CV*, *Adjacent experience* or *To discuss*, with the source and the recommended CV.
 
 ---
 
@@ -177,11 +180,11 @@ quadrantChart
 
 ## Portfolio Projects — The Evidence Base
 
-Each project below is a live deployment, a working MVP or a postgraduate study lab. Together they are the verifiable foundation for the claims made on the [portfolio site](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=projects_table). The breadth is deliberate: applied AI, social-impact platforms, attribution engineering, data pipelines, compliance tooling, e-commerce and loyalty platforms — each one a different dimension of the TPM & Applied AI Engineer profile.
+Each project below is a live deployment, a working MVP or a postgraduate study lab. Together they are the verifiable foundation for the claims made on the [portfolio site](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=projects_table). The breadth is deliberate: applied AI, social-impact platforms, attribution engineering, data pipelines, compliance tooling, e-commerce and loyalty platforms — each one a different dimension of the Applied AI Engineer & Agentic TPM profile.
 
 | Project | Problem Solved | Result | Stack |
 |---------|---------------|--------|-------|
-| [**portfolio**](https://github.com/wesleyzilva/portfolio) ↗ | Interviewers need fast, verifiable answers about a senior profile | Live portfolio with a CV-grounded AI chat that answers with sources — **this is the official site** | React · Vite · Retrieval |
+| [**portfolio**](https://github.com/wesleyzilva/portfolio) ↗ | Interviewers need fast, verifiable answers and a quick fit check for their role | Agent-first portfolio: answers with sources and checks job descriptions requirement by requirement — **this is the official site** | React · Vite · Retrieval |
 | [**ONGanizator**](https://github.com/wesleyzilva/ONGanizator) · DataSocIAl | Funders lack visibility into the maturity of social-impact organizations | Live MVP: maturity diagnostic, project marketplace by SDG, investor matching, ESG/SDG reporting | Next.js · NestJS · TypeScript |
 | [**AppliedAIEngineer**](https://github.com/wesleyzilva/AppliedAIEngineer) · Postgraduate studies | Coursework for the Postgraduate in AI Engineering (expected 2027) | Study labs: a talent recommender system and a game that generates YOLO datasets for computer vision | JavaScript · TensorFlow.js |
 | [**dradaianaferraz_gold**](https://github.com/wesleyzilva/dradaianaferraz_gold) | Google Ads spend with no attribution to patient leads | Closed attribution loop: every WhatsApp click tracked in Google Ads Smart Bidding | Angular · GA4 · Google Ads |
@@ -226,7 +229,7 @@ The same standard runs across these repositories: every `README.md`, every `git-
 ## Connect
 
 - **Portfolio:** [wesleyzilva.github.io/portfolio](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=connect_section) ← start here
-- **ATS CV:** [TPM & Applied AI Engineer (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf)
+- **ATS CV:** [Applied AI Engineer & Agentic TPM (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf)
 - **Video intro:** [Loom](https://www.loom.com/share/3d9412b9affd42d4b438aa9bb0d58c21)
 - **GitHub:** [github.com/wesleyzilva](https://github.com/wesleyzilva) ← project evidence base
 - **LinkedIn:** [linkedin.com/in/wesleyzilva](https://www.linkedin.com/in/wesleyzilva)
