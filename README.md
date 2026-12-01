@@ -110,8 +110,8 @@ quadrantChart
     y-axis Low Mastery --> High Mastery
     quadrant-1 Core Bill immediately
     quadrant-2 Foundation Specialist depth
-    quadrant-3 Emerging
-    quadrant-4 Growing
+    quadrant-3 Growing
+    quadrant-4 Emerging
     TypeScript: [0.87, 0.96]
     Angular: [0.80, 0.93]
     Java: [0.73, 0.82]
@@ -120,10 +120,6 @@ quadrantChart
     JavaScript: [0.76, 0.68]
     Python: [0.62, 0.54]
     Shell: [0.15, 0.45]
-    Agentic AI MCP: [0.86, 0.80]
-    Databricks: [0.70, 0.78]
-    RAG: [0.88, 0.44]
-    Computer Vision: [0.58, 0.32]
     Exec Communication: [0.65, 0.90]
     Agile Delivery: [0.58, 0.86]
     Stakeholder Mgmt: [0.52, 0.82]
@@ -132,16 +128,15 @@ quadrantChart
 | Type | Skills |
 |------|--------|
 | ![Hard](https://img.shields.io/badge/Hard_Skills-Technical-2563EB?style=flat-square) | TypeScript · Angular · Java · PowerShell · HTML/SCSS · JavaScript · Python · Shell |
-| ![AI](https://img.shields.io/badge/AI_%26_Data-Applied-6D28D9?style=flat-square) | Agentic AI · MCP · RAG · Databricks · Computer Vision |
 | ![Soft](https://img.shields.io/badge/Soft_Skills-Interpersonal-16a34a?style=flat-square) | Exec Communication · Agile Delivery · Stakeholder Mgmt |
 
 ### Quadrant Breakdown
 
 | Quadrant | Skills | Strategic meaning |
 |----------|--------|-------------------|
-| **Core** (High Mastery + High Demand) | TypeScript · Angular · Java · JavaScript · Python · Agentic AI & MCP · Databricks · Executive Communication · Agile Delivery · Stakeholder Alignment | Production-ready and immediately billable for global clients |
+| **Core** (High Mastery + High Demand) | TypeScript · Angular · Java · Executive Communication · Agile Delivery · Stakeholder Alignment | Production-ready and immediately billable for global clients |
 | **Foundation** (High Mastery + Specialist Demand) | PowerShell · HTML · SCSS | Operational depth; differentiator in DevOps-adjacent roles |
-| **Growing** (Building Mastery + High Demand) | RAG · Computer Vision | In active study in the AI Engineering postgraduate; expanding depth each release |
+| **Growing** (Building Mastery + High Demand) | JavaScript · Python | Active in production; expanding depth each release |
 | **Emerging** (Lower Mastery + Lower Demand) | Shell | Supporting infrastructure scripting |
 
 ---
