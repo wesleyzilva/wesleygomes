@@ -32,7 +32,8 @@
 
 - **#askToTPM**, the agent on the home page: answers interviewer questions with sources from the CV and highlights the evidence
 - A job description match: paste a job post and each requirement is marked evidence, adjacent or to discuss, with the right CV
-- Project case studies with context, role, actions and results on every card, starting with payments data
+- The 10 projects Wesley keeps ready to present, out of 20+, the last four first: cloud migration, data migration, security and, now, payments-journey data with AI agents and skills built inside the lakehouse
+- A **Hands-on** section: each technology on the page with what he did himself and where to check it (a project, the career entry or the code)
 - ATS-friendly CVs (Applied AI Engineer & Agentic TPM and IT Coordinator) plus the classic CV in seven languages
 - An `llms.txt` profile so AI assistants and search tools read the same facts
 
@@ -46,10 +47,12 @@ Every term below maps to evidence in the portfolio and to a question #askToTPM a
 
 | Search term | Evidence | Where to verify |
 |-------------|----------|-----------------|
-| **Applied AI Engineer \| Payments Data** | Current role: data-driven B2B payment journeys with Databricks, Amplitude and Datadog, and an LLM-based recommendation system; 20% fewer checkout drop-offs and 35% shorter PRD cycles | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) · #askToTPM: *"What has he done with payments data?"* |
+| **Applied AI Engineer \| Payments Data** | Current role: AI agents and agent skills built inside the lakehouse ecosystem after the M&A; data-driven B2B payment journeys with Databricks, Amplitude and Datadog, and an LLM-based recommendation system; 20% fewer checkout drop-offs and 35% shorter PRD cycles | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) · #askToTPM: *"What has he done with payments data?"* |
 | **Agentic TPM** | Tech Project Manager and Agile Delivery Lead with AI agents in the loop: SAFe PI Planning for 5 international squads (35+ members); GitHub Copilot and GenAI rollout, up to 45% faster SDLC; agentic workflows with MCP, 35% shorter PRD cycles | [Career](https://wesleyzilva.github.io/portfolio/#about) · #askToTPM: *"What does he know about agentic delivery?"* |
-| **Cloud migration (AWS)** | AWS cloud migration workstream with Kubernetes and Terraform (infrastructure as code) after the Flexpag acquisition, run alongside cybersecurity and data | [Career](https://wesleyzilva.github.io/portfolio/#about) · #askToTPM: *"Does he know Terraform?"* |
-| **Engineer & Founder (DataSocIAl)** | ONGanizator, a governance, fundraising and impact-monitoring platform for social-impact organizations | [Project 14](https://wesleyzilva.github.io/portfolio/#portfolio) · [live demo](https://wesleyzilva.github.io/ONGanizator/) · #askToTPM: *"What is DataSocIAl?"* |
+| **Cloud migration (AWS)** | Hands-on AWS cloud migration with Kubernetes and Terraform (infrastructure as code) after the Flexpag acquisition, run alongside cybersecurity and data; the program was delivered in 1.5 years against a 2-year plan | [Project 04](https://wesleyzilva.github.io/portfolio/#portfolio) · #askToTPM: *"Does he know Terraform?"* |
+| **Hands-on** | Databricks, Spark SQL and Python on the payment-journey data; AI agents, RAG and MCP; Kubernetes and Terraform on AWS; Java, Spring Boot and Angular as a full stack engineer (2016 – 2021); PL/SQL and Shell on telecom BSS/OSS; Next.js and NestJS in ONGanizator | [Hands-on](https://wesleyzilva.github.io/portfolio/#hands-on) · #askToTPM: *"How hands-on is he?"* |
+| **20+ projects · last four** | 10 projects ready to present; the last four were a cloud migration, a data migration, a security program and, now, payments-journey data with AI agents and skills on the lakehouse | [10 projects](https://wesleyzilva.github.io/portfolio/#portfolio) · #askToTPM: *"What were his last four projects?"* |
+| **Engineer & Founder (DataSocIAl)** | ONGanizator, a governance, fundraising and impact-monitoring platform for social-impact organizations | [Project 15](https://wesleyzilva.github.io/portfolio/#portfolio) · [live demo](https://wesleyzilva.github.io/ONGanizator/) · #askToTPM: *"What is DataSocIAl?"* |
 | **Agentic AI delivery** | AI agents and MCP connections to Databricks, Amplitude and Datadog; GenAI toolkit (Claude, ChatGPT, Cursor, GitHub Copilot) | [Two roles](https://wesleyzilva.github.io/portfolio/#roles) · #askToTPM: *"Is he a TPM?"* |
 | **Tech Product Owner** | Technical product discovery and backlog execution for B2B payment flows (Pix, Bacen-compliant rails); Product Owner at XBot (EdTech) | [Last 2 years](https://wesleyzilva.github.io/portfolio/#last-two-years) · #askToTPM: *"What is his current role?"* |
 | **ML / Computer Vision** | TensorFlow.js postgraduate study labs: a talent recommender system and a game that generates YOLO datasets | [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) (postgraduate studies) |
@@ -81,12 +84,12 @@ Brazil at UTC-3 gives US clients full working-day overlap and EU clients a produ
 | Metric | Evidence | Proof |
 |--------|----------|-------|
 | 20% fewer checkout drop-offs | Data-driven B2B payment journeys and an LLM-based recommendation system across enterprise utility billing flows | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) · LinkedIn Project 21 |
-| R$500M+ monthly · 100% accuracy | Payment flows after a Databricks/Spark lakehouse migration with MLOps under BACEN and FEBRABAN rules | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
-| 80M+ daily transactions | Data-intensive pipeline management with financial and regulatory impact | [Project 02](https://wesleyzilva.github.io/portfolio/#portfolio) |
+| R$500M+ monthly · 100% accuracy | Payment flows after a Databricks/Spark lakehouse migration with MLOps under BACEN and FEBRABAN rules | [Project 03](https://wesleyzilva.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
+| 80M+ daily transactions | Data-intensive pipeline management with financial and regulatory impact | [Project 05](https://wesleyzilva.github.io/portfolio/#portfolio) |
 | 35% shorter PRD cycles | GenAI workflows (Claude, ChatGPT, Cursor, GitHub Copilot) in discovery and refinement | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) |
 | 90% less security risk | 1,200+ vulnerabilities eliminated across 100+ applications in 6 months (Veracode, Rapid7, Wiz), with PCI-DSS and LGPD compliance | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
 | Up to 45% faster SDLC | GitHub Copilot and GenAI workspaces scaled across engineering teams | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
-| 14+ years · 20+ initiatives | Mission-critical delivery across LATAM, the US, the UK, South Africa and India; 5 international squads (35+ members) | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
+| 14+ years · 20+ projects | Mission-critical delivery across LATAM, the US, the UK, South Africa and India; 5 international squads (35+ members); 10 projects ready to present | [Career](https://wesleyzilva.github.io/portfolio/#about) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) |
 | AI-first model | LLM recommendations, agentic workflows and a CV-grounded AI chat, built and in use | [Portfolio chat](https://wesleyzilva.github.io/portfolio/) |
 
 ---
