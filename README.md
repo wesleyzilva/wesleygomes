@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Applied_AI-LLM_%7C_Agents_%7C_MCP-6D28D9?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Claude-Agentic_Workflows-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
   <img src="https://img.shields.io/badge/Databricks-Lakehouse-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-Kubernetes_%7C_Terraform-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
   <img src="https://img.shields.io/badge/Amplitude_%7C_Datadog-Journey_Data-632CA6?style=for-the-badge&logo=datadog&logoColor=white"/>
   <img src="https://img.shields.io/badge/TensorFlow.js-ML_Labs-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/Angular-20+-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
@@ -47,6 +48,7 @@ Every term below maps to evidence in the portfolio and to a question the chat an
 |-------------|----------|-----------------|
 | **Applied AI Engineer \| Payments Data** | Current role: data-driven B2B payment journeys with Databricks, Amplitude and Datadog, and an LLM-based recommendation system; 20% fewer checkout drop-offs and 35% shorter PRD cycles | [Project 01](https://wesleyzilva.github.io/portfolio/#portfolio) · [LinkedIn](https://www.linkedin.com/in/wesleyzilva/) · chat: *"What has he done with payments data?"* |
 | **Agentic TPM** | Tech Project Manager and Agile Delivery Lead with AI agents in the loop: SAFe PI Planning for 5 international squads (35+ members); GitHub Copilot and GenAI rollout, up to 45% faster SDLC; agentic workflows with MCP, 35% shorter PRD cycles | [Career](https://wesleyzilva.github.io/portfolio/#about) · chat: *"What does he know about agentic delivery?"* |
+| **Cloud migration (AWS)** | AWS cloud migration workstream with Kubernetes and Terraform (infrastructure as code) after the Flexpag acquisition, run alongside cybersecurity and data | [Career](https://wesleyzilva.github.io/portfolio/#about) · chat: *"Does he know Terraform?"* |
 | **Engineer & Founder (DataSocIAl)** | ONGanizator, a governance, fundraising and impact-monitoring platform for social-impact organizations | [Project 14](https://wesleyzilva.github.io/portfolio/#portfolio) · [live demo](https://wesleyzilva.github.io/ONGanizator/) · chat: *"What is DataSocIAl?"* |
 | **Agentic AI delivery** | AI agents and MCP connections to Databricks, Amplitude and Datadog; GenAI toolkit (Claude, ChatGPT, Cursor, GitHub Copilot) | [Two roles](https://wesleyzilva.github.io/portfolio/#roles) · chat: *"Is he a TPM?"* |
 | **Tech Product Owner** | Technical product discovery and backlog execution for B2B payment flows (Pix, Bacen-compliant rails); Product Owner at XBot (EdTech) | [Last 2 years](https://wesleyzilva.github.io/portfolio/#last-two-years) · chat: *"What is his current role?"* |
