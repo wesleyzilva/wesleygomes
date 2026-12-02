@@ -34,7 +34,7 @@
 - A job description match: paste a job post and each requirement is marked evidence, adjacent or to discuss, with the right CV
 - The 10 projects Wesley keeps ready to present, out of 20+, the last four first: cloud migration, data migration, security and, now, payments-journey data with AI agents and skills built inside the lakehouse
 - A **Hands-on** section: each technology on the page with what he did himself and where to check it (a project, the career entry or the code)
-- ATS-friendly CVs (Applied AI Engineer & Agentic TPM and IT Coordinator) plus the classic CV in seven languages
+- CVs in the Harvard format, ATS-friendly, in English and Portuguese (Applied AI Engineer & Agentic TPM and IT Coordinator) and in Spanish, French, Chinese, Arabic and Hindi; #askToTPM hands over the right one in the language asked
 - An `llms.txt` profile so AI assistants and search tools read the same facts
 
 This GitHub profile is the **overview and evidence base** behind those claims: production code, live demos and project-level proof of the delivery record. Roles, dates and numbers match the [LinkedIn profile](https://www.linkedin.com/in/wesleyzilva/).
@@ -111,6 +111,41 @@ Roles and dates as on the [LinkedIn profile](https://www.linkedin.com/in/wesleyz
 
 ---
 
+## Resume — Harvard Format
+
+The CV follows the Harvard resume format and stays ATS-friendly: one column, standard sections, plain text, 2 pages, in reverse chronological order. Every bullet follows the XYZ formula: what was accomplished, how it was measured and how it was done. The three most recent roles, word for word as on the CV:
+
+**SERASA EXPERIAN (FLEXPAG)** · Pato Branco, PR, Brazil\
+*Applied AI Engineer | Payments Data* · Aug 2026 – Present
+- Building, hands-on, AI agents and agent skills inside the Databricks lakehouse ecosystem to evolve payment-journey data after the M&A, connected to Databricks, Amplitude and Datadog through MCP.
+- Reduced checkout transaction drop-offs by 20% across enterprise utility billing flows by streamlining payment recurrence with an essentialist usability framework built on journey data.
+- Cut feature definition and PRD delivery cycle times by 35% by integrating GenAI workflows (Claude, ChatGPT, Cursor, GitHub Copilot) into discovery and refinement loops.
+
+**SERASA EXPERIAN (FLEXPAG)** · Recife, PE, Brazil\
+*IT Coordinator | Tech Project Manager* · Nov 2024 – Aug 2026
+- Delivered the post-acquisition program in 1.5 years against a 2-year plan by running, hands-on, the AWS cloud migration with Kubernetes and Terraform (infrastructure as code), with zero-downtime criteria and automated rollback, alongside the security and data workstreams.
+- Reduced security risk by 90% by eliminating 1,200+ vulnerabilities across 100+ applications in 6 months, building DevSecOps guardrails with Veracode, Rapid7 and Wiz under PCI-DSS and LGPD.
+- Delivered 100% transactional accuracy for R$500M+ per month in payment flows by migrating legacy analytics to a Databricks/Spark lakehouse with MLOps under BACEN and FEBRABAN rules.
+
+**SERASA EXPERIAN (SHARED SERVICES)** · São Carlos, SP, Brazil\
+*Agile Delivery Manager* · Apr 2021 – Nov 2024
+- Accelerated SDLC delivery speed by up to 45% by leading the rollout, training and enablement of GitHub Copilot and GenAI workspaces across engineering units.
+- Synchronized C-level OKRs across 5 international squads (35+ members) in LATAM, the US, the UK and South Africa by running PI Planning and SAFe governance with flow metrics (velocity, throughput, lead time).
+
+### Download the CV
+
+| Language | Applied AI Engineer & Agentic TPM | IT Coordinator |
+|----------|-----------------------------------|----------------|
+| **English** | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_ITCoordinator_WesleySilva.pdf) |
+| **Português** | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva_PT.pdf) | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_ITCoordinator_WesleySilva_PT.pdf) |
+| Español | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_ES.pdf) | — |
+| Français | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_FR.pdf) | — |
+| 中文 | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_ZH.pdf) | — |
+| العربية | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_AR.pdf) | — |
+| हिंदी | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_HI.pdf) | — |
+
+---
+
 ## Education & Certifications
 
 | Institution | Program | Period |
@@ -120,7 +155,7 @@ Roles and dates as on the [LinkedIn profile](https://www.linkedin.com/in/wesleyz
 | **Centro Universitário Central Paulista (UNICEP)** | Bachelor's Degree in Electrical Engineering | 2005 – 2011 |
 
 - **Certifications:** Professional Scrum Master III (PSM III) · Lean Six Sigma Yellow Belt · Certified Angular Developer · Certified JavaScript Developer · Datadog Tagging Best Practices · Datadog Dashboards
-- **Languages:** English (Full Professional) · Spanish (Elementary) · Chinese (Elementary)
+- **Languages:** Portuguese (Native) · English (Full Professional) · Spanish (Elementary) · Chinese (Elementary)
 
 ---
 
@@ -235,7 +270,7 @@ The same standard runs across these repositories: every `README.md`, every `git-
 
 - **Portfolio:** [wesleyzilva.github.io/portfolio](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=connect_section) ← start here
 - **#askToTPM:** [ask my agent or check a job description](https://wesleyzilva.github.io/portfolio/#askToTPM)
-- **ATS CV:** [Applied AI Engineer & Agentic TPM (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf)
+- **CV (Harvard format, ATS-friendly):** [English (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) · [Português (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva_PT.pdf) · [all languages](#download-the-cv)
 - **Video intro:** [Loom](https://www.loom.com/share/3d9412b9affd42d4b438aa9bb0d58c21)
 - **GitHub:** [github.com/wesleyzilva](https://github.com/wesleyzilva) ← project evidence base
 - **LinkedIn:** [linkedin.com/in/wesleyzilva](https://www.linkedin.com/in/wesleyzilva)
