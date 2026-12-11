@@ -56,7 +56,7 @@ Every term below maps to evidence in the portfolio and to a question #askToTPM a
 | **Agentic AI delivery** | AI agents and MCP connections to Databricks, Amplitude and Datadog; GenAI toolkit (Claude, ChatGPT, Cursor, GitHub Copilot) | [Two roles](https://wesleyzilva.github.io/portfolio/#roles) · #askToTPM: *"Is he a TPM?"* |
 | **Tech Product Owner** | Technical product discovery and backlog execution for B2B payment flows (Pix, Bacen-compliant rails); Product Owner at XBot (EdTech) | [Last 2 years](https://wesleyzilva.github.io/portfolio/#last-two-years) · #askToTPM: *"What is his current role?"* |
 | **ML / Computer Vision** | TensorFlow.js postgraduate study labs: a talent recommender system and a game that generates YOLO datasets | [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) (postgraduate studies) |
-| **AI Engineering education** | Postgraduate in AI Engineering at Centro Universitário Plínio Leite (Oct 2026 – 2027); coursework in [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) | [ATS CV](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) · #askToTPM: *"What is his education?"* |
+| **AI Engineering education** | Postgraduate in AI Engineering at Centro Universitário Plínio Leite (Oct 2026 – 2027); coursework in [AppliedAIEngineer](https://github.com/wesleyzilva/AppliedAIEngineer) | [ATS CV](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_EN.pdf) · #askToTPM: *"What is his education?"* |
 
 > **Hiring for a specific role?** Paste the job description into [#askToTPM](https://wesleyzilva.github.io/portfolio/#askToTPM): each requirement comes back as *Evidence in CV*, *Adjacent experience* or *To discuss*, with the source and the recommended CV.
 
@@ -136,13 +136,13 @@ The CV follows the Harvard resume format and stays ATS-friendly: one column, sta
 
 | Language | Applied AI Engineer & Agentic TPM | IT Coordinator |
 |----------|-----------------------------------|----------------|
-| **English** | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_ITCoordinator_WesleySilva.pdf) |
-| **Português** | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva_PT.pdf) | [PDF](https://wesleyzilva.github.io/portfolio/CV_ATS_ITCoordinator_WesleySilva_PT.pdf) |
-| Español | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_ES.pdf) | — |
-| Français | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_FR.pdf) | — |
-| 中文 | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_ZH.pdf) | — |
-| العربية | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_AR.pdf) | — |
-| हिंदी | [PDF](https://wesleyzilva.github.io/portfolio/CV_AgenticTPM_WesleySilva_HI.pdf) | — |
+| **English** | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_EN.pdf) | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_ITCoordinator_EN.pdf) |
+| **Português** | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_PT.pdf) | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_ITCoordinator_PT.pdf) |
+| Español | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_ES.pdf) | — |
+| Français | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_FR.pdf) | — |
+| 中文 | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_ZH.pdf) | — |
+| العربية | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_AR.pdf) | — |
+| हिंदी | [PDF](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_HI.pdf) | — |
 
 ---
 
@@ -270,7 +270,7 @@ The same standard runs across these repositories: every `README.md`, every `git-
 
 - **Portfolio:** [wesleyzilva.github.io/portfolio](https://wesleyzilva.github.io/portfolio/?utm_source=github&utm_medium=profile&utm_campaign=connect_section) ← start here
 - **#askToTPM:** [ask my agent or check a job description](https://wesleyzilva.github.io/portfolio/#askToTPM)
-- **CV (Harvard format, ATS-friendly):** [English (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva.pdf) · [Português (PDF)](https://wesleyzilva.github.io/portfolio/CV_ATS_AgenticTPM_WesleySilva_PT.pdf) · [all languages](#download-the-cv)
+- **CV (Harvard format, ATS-friendly):** [English (PDF)](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_EN.pdf) · [Português (PDF)](https://wesleyzilva.github.io/portfolio/WesleySilva_TPM_AIengineer_PT.pdf) · [all languages](#download-the-cv)
 - **Video intro:** [Loom](https://www.loom.com/share/3d9412b9affd42d4b438aa9bb0d58c21)
 - **GitHub:** [github.com/wesleyzilva](https://github.com/wesleyzilva) ← project evidence base
 - **LinkedIn:** [linkedin.com/in/wesleyzilva](https://www.linkedin.com/in/wesleyzilva)
